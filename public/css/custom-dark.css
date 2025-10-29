@@ -93,6 +93,20 @@ body, #content-wrapper, #content, .topbar, .sticky-footer {
     color: var(--sidebar-text) !important;
 }
 
+:root {
+    --topbar-title-color: #000000; 
+}
+
+[data-bs-theme="dark"] {
+    --topbar-title-color: #ffffff; 
+}
+
+.topbar-title {
+    color: var(--topbar-title-color);
+    transition: color 0.3s;
+}
+
+
 /* ======================= */
 /* CONTENT WRAPPER & TOPBAR */
 /* ======================= */

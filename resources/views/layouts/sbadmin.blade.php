@@ -88,10 +88,10 @@
             </a>
         </li>
 
-        <li class="nav-item">
-            <a class="nav-link" href="{{ route('evaluasi.index') }}">
-                <i class="bi bi-clipboard-check"></i>
-                <span>Evaluasi Kinerja</span>
+        <li class="nav-item {{ request()->is('evaluasi*') ? 'active' : '' }}">
+            <a class="nav-link d-flex align-items-center py-2 px-3 rounded hover-bg-light" href="{{ route('evaluasi.index') }}">
+                <i class="bi bi-clipboard-check me-2"></i>
+                <span class="sidebar-text">Evaluasi Kinerja</span>
             </a>
         </li>
         @endrole
@@ -233,7 +233,7 @@
     <!-- Topbar -->
     <nav class="navbar navbar-expand navbar-light bg-white topbar fixed-top shadow">
         <div class="container-fluid">
-            <h3 class="fw-bold mb-0 text-primary" style="margin-left: 30px;">
+            <h3 class="fw-bold mb-0 topbar-title" style="margin-left: 30px;">
                 Sistem Menejemen Al Kushnaniyah
             </h3>
 
